@@ -1,0 +1,283 @@
+1
+00:00:00,000 --> 00:00:02,332
+Socho, ek weekend. Sirf saat
+
+2
+00:00:02,332 --> 00:00:04,163
+ghante. Aur ek bank ke
+
+3
+00:00:04,163 --> 00:00:06,745
+debit cards se, atthaais deshon
+
+4
+00:00:06,745 --> 00:00:09,576
+mein, atthattar crore rupaye nikal
+
+5
+00:00:09,576 --> 00:00:11,491
+liye gaye. Bank ko pata
+
+6
+00:00:11,491 --> 00:00:12,740
+bhi nahi chala.
+
+7
+00:00:13,040 --> 00:00:14,467
+Yeh koi movie nahi hai.
+
+8
+00:00:14,467 --> 00:00:15,646
+Yeh hua tha Pune ke
+
+9
+00:00:15,646 --> 00:00:17,384
+Cosmos Bank ke saath, August
+
+10
+00:00:17,384 --> 00:00:19,184
+do hazaar atharah mein. Total
+
+11
+00:00:19,184 --> 00:00:21,604
+nuksaan: lagbhag chaurani crore rupaye.
+
+12
+00:00:21,904 --> 00:00:23,666
+Pehle samjho, ATM ka payment
+
+13
+00:00:23,666 --> 00:00:25,301
+kaise chalta hai. Aap card
+
+14
+00:00:25,301 --> 00:00:26,874
+lagate ho, request ek ATM
+
+15
+00:00:26,874 --> 00:00:28,447
+switch ke paas jaati hai.
+
+16
+00:00:28,447 --> 00:00:30,083
+Yeh switch bank se poochta
+
+17
+00:00:30,083 --> 00:00:31,718
+hai: paisa hai? Haan bola,
+
+18
+00:00:31,718 --> 00:00:33,354
+toh cash nikalta hai. Bas,
+
+19
+00:00:33,354 --> 00:00:34,864
+yeh switch hi hackers ka
+
+20
+00:00:34,864 --> 00:00:35,556
+target tha.
+
+21
+00:00:35,856 --> 00:00:37,286
+Hackers ne bank ke andar
+
+22
+00:00:37,286 --> 00:00:39,252
+malware pahunchaya. Is malware ne
+
+23
+00:00:39,252 --> 00:00:40,860
+ek nakli, proxy switch bana
+
+24
+00:00:40,860 --> 00:00:42,528
+diya. Ab har payment request
+
+25
+00:00:42,528 --> 00:00:44,077
+is nakli switch se guzarti
+
+26
+00:00:44,077 --> 00:00:45,209
+thi, aur woh sab ko
+
+27
+00:00:45,209 --> 00:00:46,460
+approve kar deta tha.
+
+28
+00:00:46,760 --> 00:00:48,341
+Ab hackers ke paas cloned
+
+29
+00:00:48,341 --> 00:00:49,986
+Visa aur RuPay debit cards
+
+30
+00:00:49,986 --> 00:00:51,947
+the. Gyaarah August ko, dopahar
+
+31
+00:00:51,947 --> 00:00:53,276
+teen se raat dus baje
+
+32
+00:00:53,276 --> 00:00:55,743
+tak, hazaaron transactions hue. Lagbhag
+
+33
+00:00:55,743 --> 00:00:57,640
+chauda hazaar aath sau unchaas
+
+34
+00:00:57,640 --> 00:00:59,854
+card transactions. Sirf saat ghante
+
+35
+00:00:59,854 --> 00:01:02,005
+mein, atthaais deshon mein, kareeb
+
+36
+00:01:02,005 --> 00:01:03,460
+atthattar crore rupaye.
+
+37
+00:01:03,760 --> 00:01:05,542
+Lekin kahani yahan khatam nahi
+
+38
+00:01:05,542 --> 00:01:07,205
+hui. Terah August ko hackers
+
+39
+00:01:07,205 --> 00:01:08,512
+ne SWIFT system se bhi
+
+40
+00:01:08,512 --> 00:01:10,413
+paisa bheja. Lagbhag terah point
+
+41
+00:01:10,413 --> 00:01:12,017
+nau crore rupaye, Hong Kong
+
+42
+00:01:12,017 --> 00:01:13,443
+ki ek company ke account
+
+43
+00:01:13,443 --> 00:01:13,740
+mein.
+
+44
+00:01:14,040 --> 00:01:15,418
+Bank ko pata kaise chala?
+
+45
+00:01:15,418 --> 00:01:17,513
+Reconciliation mein gadbad nazar aayi:
+
+46
+00:01:17,513 --> 00:01:18,946
+bahar ke deshon mein bahut
+
+47
+00:01:18,946 --> 00:01:20,876
+zyada withdrawals. Tab jaake police
+
+48
+00:01:20,876 --> 00:01:22,364
+aur CERT-In ko khabar gayi.
+
+49
+00:01:22,664 --> 00:01:24,270
+Ek important baat. Bank ne
+
+50
+00:01:24,270 --> 00:01:26,062
+kaha ki customers ke accounts
+
+51
+00:01:26,062 --> 00:01:27,669
+safe the, aur core banking
+
+52
+00:01:27,669 --> 00:01:29,337
+system ko haath nahi lagaya
+
+53
+00:01:29,337 --> 00:01:30,943
+gaya. Nuksaan bank ka hua.
+
+54
+00:01:30,943 --> 00:01:32,611
+Kuch reports ke mutabiq, is
+
+55
+00:01:32,611 --> 00:01:34,218
+tarah ke attacks ke peeche
+
+56
+00:01:34,218 --> 00:01:35,948
+North Korea ke Lazarus group
+
+57
+00:01:35,948 --> 00:01:37,493
+jaise gang ho sakte hain,
+
+58
+00:01:37,493 --> 00:01:39,717
+lekin yeh official confirmation nahi
+
+59
+00:01:39,717 --> 00:01:39,964
+hai.
+
+60
+00:01:40,264 --> 00:01:41,752
+Seekh kya mili? Ek: ATM
+
+61
+00:01:41,752 --> 00:01:43,627
+switch aur payment systems ko
+
+62
+00:01:43,627 --> 00:01:45,438
+alag network mein rakho. Do:
+
+63
+00:01:45,438 --> 00:01:47,249
+har transaction ki real time
+
+64
+00:01:47,249 --> 00:01:49,448
+monitoring karo. Teen: malware aur
+
+65
+00:01:49,448 --> 00:01:51,259
+unusual activity ke liye SOC
+
+66
+00:01:51,259 --> 00:01:53,717
+team rakho. Cybersecurity sirf hacking
+
+67
+00:01:53,717 --> 00:01:55,140
+nahi, defense bhi hai.
+
+68
+00:01:55,440 --> 00:01:57,278
+Agar aap cybersecurity mein career
+
+69
+00:01:57,278 --> 00:01:58,846
+banana chahte ho, toh Network
+
+70
+00:01:58,846 --> 00:02:00,414
+Kings ke saath shuruaat karo.
+
+71
+00:02:00,414 --> 00:02:01,820
+Link description mein hai.

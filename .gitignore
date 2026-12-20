@@ -24,4 +24,6 @@ pnpm-debug.log*
 .cache
 .stackbit/cache
 # Local Netlify folder
-.netlify
+.netlifyvideos/*/build/*.mp4
+videos/*/build/*.png
+videos/*/build/*.txt
