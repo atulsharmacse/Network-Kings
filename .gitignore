@@ -30,3 +30,5 @@ videos/*/build/*.txt
 videos/*/build/*.wav
 videos/*/build/*.jpg
 videos/*/build/render.log
+videos/*/clips/
+videos/*/images/
