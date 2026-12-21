@@ -27,3 +27,6 @@ pnpm-debug.log*
 .netlifyvideos/*/build/*.mp4
 videos/*/build/*.png
 videos/*/build/*.txt
+videos/*/build/*.wav
+videos/*/build/*.jpg
+videos/*/build/render.log

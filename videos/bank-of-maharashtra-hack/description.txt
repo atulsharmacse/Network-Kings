@@ -1,0 +1,16 @@
+Pune ke Bank of Maharashtra se 4 din mein ₹92.5 crore kaise gaayab hue? Maker-checker approval aur OTP system ke saath chhed-chhaad, 1,113 transactions, 57 banks. Poori kahani 2.5D animation mein.
+
+0:00 Hook: ₹92.5 crore, 4 din
+0:14 Bank of Maharashtra, 14-17 Dec 2026
+0:25 Maker-checker + OTP kya hai
+0:40 Attack: roles tampered, OTP manipulated
+0:54 1,113 transactions, 57 banks
+1:04 Kiska paisa gaya: Gram Sadak Yojana, BCCI
+1:20 Aam customers safe?
+1:31 Jaanch: FIR, 200 police, arrests?
+1:42 Kaise rokein: PAM, alerts, SOC
+1:59 Cybersecurity career
+
+Sources: Outlook India and PTI (Millennium Post), 20 Dec 2026; Pune Police briefings. Figures are as reported by police; the investigation is ongoing.
+
+#cybersecurity #bankofmaharashtra #cybercrime #networkkings
