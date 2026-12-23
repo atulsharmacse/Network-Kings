@@ -26,7 +26,7 @@ LONG=[
 ]
 SHORT=[
  ("H1","hook",dict(tag='SARKARI BANK'),"₹92.5 CRORE","4 DIN MEIN GAAYAB",True,
-  "Chaar din mein ek sarkari bank se saadhe baanve crore gaayab. Aur hackers ne kisi ATM ko nahi, bank ke system ko hi hack kar liya."),
+  "Chaar din. Ek sarkari bank. Aur saadhe baanve crore rupaye gaayab. Hackers ne kisi ATM ko nahi, bank ke system ko hi hack kar liya."),
  ("H2","attack",dict(server='BANK SERVER',serverSub='Bank of Maharashtra',hitAt=1.0,tags=['MAKER-CHECKER: TAMPERED','OTP: MANIPULATED'],tagAt=['w:maker','w:OTP']),"SYSTEM HACKED","DEC 2026 · POLICE KE MUTABIQ",True,
   "Bank of Maharashtra, December do hazaar chabbees. Police ke mutabiq, hackers ne maker checker approval aur OTP system ke saath chhed-chhaad ki."),
  ("H3","flow",dict(flowAt=0.4,countDur=2.5),"PAISA BIKHER DIYA","~₹88 CR GRAM SADAK YOJANA SE",False,
