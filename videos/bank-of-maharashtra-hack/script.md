@@ -26,7 +26,7 @@ L09 KAISE ROKEIN? | Seekh kya hai? Ek: admin aur approval roles par kadi nazar. 
 L10 AAPKA NEXT STEP | Aise attacks rokne waale cybersecurity experts ki demand tezi se badh rahi hai. Agar aap ye career banana chahte ho, toh Network Kings ke saath shuruaat karo. Link description mein hai.
 
 ## SHORT (9:16, ~34s)
-H1 ₹92.5 CRORE | Chaar din mein ek sarkari bank se baanve point paanch crore gaayab. Aur hackers ne kisi ATM ko nahi, bank ke system ko hi hack kar liya.
+H1 ₹92.5 CRORE | Chaar din mein ek sarkari bank se saadhe baanve crore gaayab. Aur hackers ne kisi ATM ko nahi, bank ke system ko hi hack kar liya.
 H2 SYSTEM HACKED | Bank of Maharashtra, December do hazaar chabbees. Police ke mutabiq, hackers ne maker checker approval aur OTP system ke saath chhed-chhaad ki.
 H3 PAISA BIKHER DIYA | Fir ek hazaar ek sau terah transactions, sattaavan banks mein. Sabse zyada, lagbhag atthaasi crore, Gram Sadak Yojana ke account se.
 H4 CUSTOMERS SAFE | Aam customers ka paisa safe hai, aur jaanch jaari hai. Aise attacks rokna seekhna hai? Link description mein.
