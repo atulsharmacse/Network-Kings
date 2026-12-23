@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;color:#fff}
+.sc{position:absolute;left:0;right:0}
+#top{top:0;height:38%;background:linear-gradient(#02060ee0,#02060e80 45%,transparent)}
+#bot{bottom:0;height:42%;background:linear-gradient(transparent,#02060e90 50%,#02060ee8)}
+.port #top{height:36%}.port #bot{height:50%}
+#brand{position:absolute;font-weight:800;letter-spacing:.2em;color:#fff}#brand b{color:#ffc83d}
+#head{position:absolute}
+#h2{display:inline-block;font-weight:800;letter-spacing:.12em;background:#e5233b;padding:.35em .8em;border-radius:.3em}
+#h1{font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:.16em;text-shadow:0 .04em .3em #000b}
+#h1.red{color:#ffd23d}
+#cards{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+#cards.row{flex-direction:row}#cards.right{align-items:flex-end}
+.card{background:#071326d9;border:1.5px solid #ffffff2e;border-left:7px solid #3fa9ff;border-radius:14px;padding:16px 26px;box-shadow:0 18px 50px #0009}
+.card.red{border-left-color:#ff3b52}.card.green{border-left-color:#2ee59d}.card.gold{border-left-color:#ffc83d}
+.card b{display:block;font-weight:900;letter-spacing:-.01em;line-height:1.08}.card i{display:block;font-style:normal;font-weight:600;color:#b9cbe6;margin-top:.25em}
+#cap{position:absolute;left:6%;right:6%;text-align:center;font-weight:900;line-height:1.2}
+#cap span{display:inline-block;margin:0 .14em;text-shadow:0 .05em .12em #000,0 0 .35em #000}
+#cap .on{color:#ffd23d}
+#src{position:absolute;left:0;right:0;text-align:center;color:#c3cfe2;font-weight:500;text-shadow:0 1px 4px #000}
+#flash{position:absolute;inset:0;background:#fff}
+</style></head><body><div id="top" class="sc"></div><div id="bot" class="sc"></div>
+<div id="brand">NETWORK <b>KINGS</b></div><div id="head"><div id="h2"></div><div id="h1"></div></div><div id="cards"></div><div id="cap"></div><div id="src"></div><div id="flash"></div>
+<script>
+const g=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),4);
+let D,cur=-1,last='';
+window.setup=d=>{D=d;const P=innerHeight>innerWidth;document.body.className=P?'port':'';
+ const st=(i,o)=>Object.assign(g(i).style,o);
+ if(P){st('brand',{top:'205px',left:'60px',fontSize:'27px'});st('head',{top:'262px',left:'60px',right:'60px'});st('h2',{fontSize:'29px'});st('h1',{fontSize:'104px'});
+  st('cards',{left:'60px',bottom:'720px'});st('cap',{fontSize:'74px',bottom:'470px'});st('src',{fontSize:'19px',bottom:'405px',padding:'0 60px'})}
+ else{st('brand',{top:'52px',right:'70px',fontSize:'25px'});st('head',{top:'48px',left:'70px'});st('h2',{fontSize:'25px'});st('h1',{fontSize:'92px'});
+  st('cards',{left:'70px',top:'245px'});st('cap',{fontSize:'62px',bottom:'74px'});st('src',{fontSize:'18px',bottom:'26px'})}
+ g('src').textContent=d.src;window.P=P};
+window.render=T=>{let i=D.scenes.findIndex(s=>T>=s.start&&T<s.start+s.dur);if(i<0)i=D.scenes.length-1;const s=D.scenes[i],t=T-s.start,out=cl((s.dur-t)/.2);
+ if(i!==cur){cur=i;if(!P){const o=s.layout;g('cards').className=o=='low'?'row':o||'';g('head').style.top=o=='low'?'610px':'48px';Object.assign(g('cards').style,{top:o=='low'?'782px':'245px',left:o=='right'?'auto':'70px',right:o=='right'?'70px':'auto'})}g('h1').innerHTML=s.h1;g('h1').className=s.red?'red':'';g('h2').textContent=s.h2;
+  g('cards').innerHTML=s.cards.map(c=>`<div class="card ${c.c||''}" style="font-size:${P?46:40}px"><b>${c.b}</b>${c.i?`<i style="font-size:${P?28:24}px">${c.i}</i>`:''}</div>`).join('')}
+ const ho=s.headOff?cl((s.headOff-t)/.2):1,a=eo(t/.45)*ho,b=eo((t-.1)/.45)*ho;g('h2').style.opacity=a*out;g('h2').style.transform=`translateX(${(1-a)*-50}px)`;g('h1').style.opacity=b*out;g('h1').style.transform=`translateY(${(1-b)*36}px)`;
+ [...g('cards').children].forEach((e,k)=>{const c=s.cards[k],q=eo((t-c.at)/.4),off=c.off?cl((c.off-t)/.2):1;e.style.display=(t<c.at&&!P||c.off&&t>=c.off||(P&&t<c.at))?'none':'block';e.style.opacity=q*out*off;e.style.transform=`translateX(${(1-q)*-60}px)`;
+  if(c.n){const v=Math.round(c.n*eo((t-c.at)/1.4)).toLocaleString('en-IN');e.firstChild.textContent=c.b.replace('#',v)}});
+ g('flash').style.opacity=i>0?cl(.5-t*2.5)*.8:0;
+ const c=D.caps.find(c=>T>=c.s&&T<c.e);g('cap').innerHTML=c?c.w.map(w=>`<span class="${T>=w.s&&T<w.e+.03?'on':''}">${w.t}</span>`).join(''):'';
+ const k=document.body.innerHTML,ch=k!==last;last=k;return ch};
+</script></body></html>

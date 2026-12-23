@@ -1,0 +1,12 @@
+"""Thumbnail (1280x720) and Short cover (1080x1920)."""
+import os
+from playwright.sync_api import sync_playwright
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CSS="*{margin:0;box-sizing:border-box}body{overflow:hidden;font-family:Inter,sans-serif;font-weight:900;color:#fff;background:#050a14}.bg{position:absolute;background-size:cover}.sh{position:absolute;inset:0}h1{font-weight:900;letter-spacing:-.035em;line-height:.9;color:#ffd42e;text-shadow:0 6px 0 #000,0 0 40px #000}.r{display:inline-block;background:#e5233b;border-radius:12px;letter-spacing:.02em}.w{position:absolute}.b{position:absolute;font-weight:800;letter-spacing:.2em}.b b{color:#ffc83d}"
+P=[('thumbnail_long',1280,720,f"<div class=bg style='inset:0;background-image:url(file://{R}/images/Azg0nt.png);background-position:4% 72%;background-size:132%'></div><div class=sh style='background:linear-gradient(90deg,#02050cf2 0%,#02050cc0 34%,#0000 62%)'></div><div class=w style='left:44px;top:150px'><div class=r style='font-size:40px;padding:8px 20px;margin-bottom:22px'>BANK ACCOUNT KHAALI?</div><h1 style='font-size:176px'>6 SCAM</h1><div style='font-size:46px;margin-top:22px;text-shadow:0 3px 12px #000'>Pehchaan lo, bach jao</div></div><div class=b style='left:46px;top:40px;font-size:22px'>NETWORK <b>KINGS</b></div>"),
+ ('cover_short',1080,1920,f"<div class=bg style='left:0;right:0;top:420px;height:1080px;background-image:url(file://{R}/images/Azg0nt.png);background-position:66% 86%;background-size:auto 130%'></div><div class=sh style='background:linear-gradient(#050a14 20%,#050a1400 30%,#050a1400 60%,#050a14 80%)'></div><div class=w style='left:60px;right:60px;top:210px;text-align:center'><div class=r style='font-size:52px;padding:12px 30px;margin-bottom:26px'>BANK ACCOUNT KHAALI?</div></div><div class=w style='left:40px;right:40px;top:1290px;text-align:center'><h1 style='font-size:168px'>3 GALTIYAN</h1></div><div class=b style='left:0;right:0;top:140px;text-align:center;font-size:30px'>NETWORK <b>KINGS</b></div>")]
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/opt/pw-browsers/chromium',args=['--no-sandbox'])
+    for n,w,h,html in P:
+        pg=b.new_page(viewport={'width':w,'height':h});open('/tmp/claude-0/s/895066079027/scratchpad/th.html','w').write(f'<meta charset=utf-8><style>{CSS}</style>{html}');pg.goto('file:///tmp/claude-0/s/895066079027/scratchpad/th.html');pg.wait_for_timeout(600);pg.screenshot(path=f'{R}/{n}.png');pg.close()
+    b.close()
